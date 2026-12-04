@@ -53,12 +53,12 @@
         };
         jiejie-nvim = pkgs.vimUtils.buildVimPlugin {
           name = "jiejie-nvim";
-          version = "unstable-2026-11-12";
+          version = "unstable-2026-12-04";
           src = pkgs.fetchFromGitHub {
             owner = "jceb";
             repo = "jiejie.nvim";
-            rev = "32aa4017334bae8e966fa269c9fef2d7d7a370bc";
-            sha256 = "0xn6gmmlcwm0as9byasq9ipr0kfkk6y67xxics2mdnhy8s38i440";
+            rev = "0ff7c0d3b80887d8c0d98e8205c6954d5c8a6fec";
+            sha256 = "0cfb6lqyyam0181ngjxs6wl9jgpxrh67krjkqljhx8v97gmyf0qy";
           };
           doCheck = false;
         };
