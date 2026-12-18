@@ -3,8 +3,8 @@ let
   tokyoNight = pkgs.fetchFromGitHub {
     owner = "folke";
     repo = "tokyonight.nvim";
-    rev = "cdc07ac78467a233fd62c493de29a17e0cf2b2b6";
-    sha256 = "0kc1l1i7d8fsgq1snpzxjdmp4lp7h6mccp83zzn1w35vwxd93n3b";
+    rev = "590951094a8f0b422b17c45788500fd719de86aa";
+    sha256 = "0hvm38ydsrmlzxbnwghzc1ij5q8lhvr7ggh17fzmz8f3hwj4njfw";
   };
   tokyoNightTmuxTheme = builtins.replaceStrings [ "" "" "" "" ] [ "" "" "" "" ] (
     builtins.readFile "${tokyoNight}/extras/tmux/tokyonight_night.tmux"
